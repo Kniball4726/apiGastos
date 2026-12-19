@@ -1,3 +1,3 @@
-const aplicacion = require("./src/server");
+const aplicacion = require("./src/connection/server");
 
 aplicacion();
